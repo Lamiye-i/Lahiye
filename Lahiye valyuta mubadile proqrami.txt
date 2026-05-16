@@ -1,0 +1,59 @@
+using System;
+
+namespace ValyutaMubadileProgrami
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("=== Valyuta Mübadilə Proqramı ===");
+
+            double usd = 1.70;
+            double eur = 1.85;
+            double tryy = 0.043;
+            double rub = 0.019;
+
+            Console.WriteLine("Valyuta seçin:");
+            Console.WriteLine("1 - USD");
+            Console.WriteLine("2 - EUR");
+            Console.WriteLine("3 - TRY");
+            Console.WriteLine("4 - RUB");
+
+            Console.Write("Seçiminizi daxil edin: ");
+            int secim = Convert.ToInt32(Console.ReadLine());
+
+            Console.Write("Məbləği daxil edin: ");
+            double mebleg = Convert.ToDouble(Console.ReadLine());
+
+            double netice = 0;
+
+            if (secim == 1)
+            {
+                netice = mebleg * usd;
+                Console.WriteLine("Nəticə: " + netice + " AZN");
+            }
+            else if (secim == 2)
+            {
+                netice = mebleg * eur;
+                Console.WriteLine("Nəticə: " + netice + " AZN");
+            }
+            else if (secim == 3)
+            {
+                netice = mebleg * tryy;
+                Console.WriteLine("Nəticə: " + netice + " AZN");
+            }
+            else if (secim == 4)
+            {
+                netice = mebleg * rub;
+                Console.WriteLine("Nəticə: " + netice + " AZN");
+            }
+            else
+            {
+                Console.WriteLine("Yanlış seçim etdiniz!");
+            }
+
+            Console.WriteLine("Proqram bitdi.");
+            Console.ReadKey();
+        }
+    }
+}
